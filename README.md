@@ -174,7 +174,7 @@ mypy && ruff check src tests scripts
 python scripts/benchmark.py   # the numbers above
 ```
 
-CI runs the tests on Linux and Windows (Python 3.10 and 3.13) and macOS, type
+CI runs the tests on Linux and Windows (Python 3.10 and 3.13), type
 and lint checks, the benchmark (it fails if an implant drops below 0.85), and
 [LeakHound](https://github.com/cagri-yalcin/leakhound) over the whole git
 history.

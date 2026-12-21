@@ -1,0 +1,21 @@
+name: macos
+
+# Separate from "tests" and started by hand: GitHub's macOS runners are often not
+# assigned at all, and a job that never started says nothing about the code.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: macos-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+      - run: python -m pip install -e ".[dev]"
+      - run: python -m pytest
