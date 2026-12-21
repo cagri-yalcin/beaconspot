@@ -1,0 +1,6 @@
+# Destinations that are periodic on purpose. One entry per line:
+# an address, a network, :port, address:port or a host name.
+# Check every entry: an allowlisted destination is never scored.
+
+:123                  # NTP, every host, by design
+198.51.100.10:443     # patch agent, hourly (synthetic example network)
